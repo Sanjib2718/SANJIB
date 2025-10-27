@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CIBIL Score Check </title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body
+  <main class="container">
+    <h1>CIBIL Score Check </h1>
+
+    <form id="cibilForm" autocomplete="off">
+      <label>
+        Full name
+        <input type="text" name="name" id="name" required maxlength="100" />
+      </label>
+
+      <label>
+        PAN number
+        <input type="text" name="pan" id="pan" required maxlength="10" pattern="[A-Z]{5}[0-9]{4}[A-Z]" title="Format: AAAAA9999A" />
+      </label>
+
+      <label>
+        Mobile number
+        <input type="tel" name="mobile" id="mobile" required pattern="[0-9]{10}" title="10 digit mobile" />
+      </label>
+
+      <label>
+        Date of birth
+        <input type="date" name="dob" id="dob" required />
+      </label>
+
+      <div class="actions">
+        <button type="submit">Check Score</button>
+      </div>
+    </form>
+
+    <section id="result" class="hidden">
+      <h2>Result</h2>
+      <div id="resultBox"></div>
+      <button id="checkAgain">Check again</button>
+    </section>
+
+    <p class="note">
+      This is a demo. Do not submit real sensitive data here. For production,
+      integrate with the authorised CIBIL API and follow all legal & security requirements.
+    </p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
